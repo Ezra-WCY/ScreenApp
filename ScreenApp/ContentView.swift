@@ -12,7 +12,7 @@ struct ContentView: View {
         ZStack {
             Color.blue
             VStack{
-                Text("ezra")
+                Text("ezra soiap dhsahfophaoip fhoadhf oahso ihoiasfh iopdahofhidoahiofphopashio fa")
                     .font(.largeTitle)
                     .foregroundStyle(.white)
                 Text("IAIN")

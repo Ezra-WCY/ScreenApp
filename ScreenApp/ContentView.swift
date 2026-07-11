@@ -13,6 +13,7 @@ struct ContentView: View {
             Color.blue
             VStack{
                 Text("Ezra is three")
+                Text("ezra soiap dhsahfophaoip fhoadhf oahso ihoiasfh iopdahofhidoahiofphopashio fa")
                     .font(.largeTitle)
                     .foregroundStyle(.white)
                 Text("IAIN")

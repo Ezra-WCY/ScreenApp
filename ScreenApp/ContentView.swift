@@ -11,10 +11,15 @@ struct ContentView: View {
     var body: some View {
         ZStack {
             Color.blue
-            Text("ezra")
-                .font(.largeTitle)
-                .foregroundStyle(.white)
-            
+            VStack{
+                Text("ezra")
+                    .font(.largeTitle)
+                    .foregroundStyle(.white)
+                Text("IAIN")
+                    .font(.largeTitle)
+                    .bold()
+                    .foregroundStyle(.red)
+            }
             
           
         }
